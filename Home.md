@@ -1,1 +1,1 @@
-Welcome to the packet wiki!
+Welcome to the brightjs wiki!
